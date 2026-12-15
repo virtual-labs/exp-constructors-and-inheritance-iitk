@@ -15,7 +15,7 @@
 		"c": "The __eq(other) method is defined in the object class",
 		"d": "All of the above"
 	},
-	"correctAnswer": "c"
+	"correctAnswer": "d"
 }, {
 	"question": "Which of the following is correct?",
 	"answers": {
