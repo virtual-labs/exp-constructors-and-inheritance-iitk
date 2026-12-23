@@ -4,9 +4,9 @@
 		"a": "The __init__() method is defined in the object class.",
 		"b": "The __new__() method is defined in the object class.",
 		"c": "By default, the __new__() method invokes the __init__ method.",
-		"d": "Only a & b"
+		"d": "All of the above"
 	},
-	"correctAnswer": "d"
+	"correctAnswer": "b"
 }, {
 	"question": "Which of the following statements is true?",
 	"answers": {
@@ -15,7 +15,7 @@
 		"c": "The __eq(other) method is defined in the object class",
 		"d": "All of the above"
 	},
-	"correctAnswer": "b"
+	"correctAnswer": "c"
 }, {
 	"question": "Which of the following is correct?",
 	"answers": {
