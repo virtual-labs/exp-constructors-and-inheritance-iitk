@@ -6,7 +6,7 @@
 		"c": "By default, the __new__() method invokes the __init__ method.",
 		"d": "a & b"
 	},
-	"correctAnswer": "d"
+	"correctAnswer": "b"
 }, {
 	"question": "Which of the following statements is true?",
 	"answers": {
@@ -15,7 +15,7 @@
 		"c": "The __eq(other) method is defined in the object class",
 		"d": "All of the above"
 	},
-	"correctAnswer": "b"
+	"correctAnswer": "c"
 }, {
 	"question": "Which of the following is correct?",
 	"answers": {
